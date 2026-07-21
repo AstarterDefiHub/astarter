@@ -1,0 +1,36 @@
+name: Report a documentation problem
+description: Report inaccurate, unclear, or broken public documentation.
+title: "[Docs]: "
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository contains public documentation only. Do not include confidential information, security vulnerabilities, credentials, or proprietary implementation details.
+  - type: input
+    id: location
+    attributes:
+      label: Page or section
+      description: Link to the relevant page, file, or section.
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What needs correction?
+      description: Describe the problem clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Official supporting source
+      description: Link to the applicable astarter.io or astarter.gitbook.io material, if available.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included confidential information or a security vulnerability.
+          required: true

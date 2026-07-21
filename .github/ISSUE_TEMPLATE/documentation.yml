@@ -1,0 +1,29 @@
+name: Suggest a documentation improvement
+description: Propose a factual improvement to Astarter's public documentation.
+title: "[Docs]: "
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please base suggestions on official public Astarter materials. This is not a channel for proprietary implementation details or security reports.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: Explain the change and why it would help.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Official supporting source
+      description: Link to the applicable astarter.io or astarter.gitbook.io material.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: My proposal contains no confidential information, token advice, or security vulnerability.
+          required: true

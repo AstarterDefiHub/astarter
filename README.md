@@ -41,6 +41,15 @@ This repository exists to provide:
 
 It does not publish proprietary implementations. Requests for private technical material, contracts, credentials, or non-public APIs will not be accepted here.
 
+## Repository map
+
+- `docs/` — durable links and public-reference material.
+- `.github/` — issue forms and pull-request guidance.
+- `CONTRIBUTING.md` — contribution standards.
+- `CODE_OF_CONDUCT.md` — community expectations.
+- `SECURITY.md` — private security-reporting guidance.
+- `SUPPORT.md` — where to ask questions and find help.
+
 ## Contributing
 
 Documentation improvements are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. For security matters, follow [SECURITY.md](SECURITY.md) and do not create a public issue.

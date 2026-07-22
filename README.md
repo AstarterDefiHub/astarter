@@ -28,6 +28,8 @@ Product availability and timelines can change. Nothing in this repository should
 
 - Website: [astarter.io](https://astarter.io)
 - Documentation: [astarter GitBook](https://astarter.gitbook.io/astarter)
+- Whitepaper: [Astarter whitepaper](https://astarter.gitbook.io/astarter/whitepaper)
+- Verified on-chain contracts: [operational contract references](docs/official-resources.md#verified-on-chain-contracts)
 - App: [dex.astarter.io](https://dex.astarter.io)
 - Security contact: [contact@astarter.io](mailto:contact@astarter.io)
 
